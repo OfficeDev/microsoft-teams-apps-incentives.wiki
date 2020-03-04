@@ -40,6 +40,7 @@ The admin page will have the following tabs:
 
 Admins can navigate back to the home page at any point. They will be able to perform all the activities that an end user can perform.
 
+<<ToDo>> Placeholder for mockup of Admin module
 
 - [Solution overview](Solution-Overview)
 
