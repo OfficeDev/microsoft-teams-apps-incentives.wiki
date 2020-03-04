@@ -31,15 +31,14 @@ This is the app landing page that is displayed to the users once they login to t
 **Admin**
 
 Before the apps can be used by end users, Admins will have to log in to the app and create activities and rewards. They will log in to the app and navigate to the Admin module through a link at the top of the landing page.
+
 The admin page will have the following tabs:
-1. Approve rewards
- - Adjust points
- - Update activities
- - Update rewards
+1. **Update activities**: Add and edit activities 
+2. **Update rewards**: Add and edit rewards
+3. **Approve rewards**: Approve reward requests from users and assign voucher codes
+4. **Adjust points**: Manually add or remove points for a user. For Ex: Admins can adjust points for a user if they finds out if the user has not completed a activity but has marked it as complete in the App.   
 
-Admin users can navigate back to the home page at any point of time. They will be able to perform all the activities that an end user can perform.
-
-
+Admins can navigate back to the home page at any point. They will be able to perform all the activities that an end user can perform.
 
 
 - [Solution overview](Solution-Overview)
