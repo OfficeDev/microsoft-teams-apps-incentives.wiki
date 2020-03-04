@@ -26,10 +26,11 @@ This is the app landing page that is displayed to the users once they login to t
 4. **Your progress**: Shows metrics related to user's current progress like Accumulated points, No of rewards collected etc.  
 5. **Activities with incentives**: Shows the list of activities which are currently running and active.
 
-![UserPage](/Wiki/Images/HomePage.png)
+<<ToDo>> Placeholder for mockup of Home screen
+
 **Admin**
 
-Before the apps can be used by users, admin will have to log in to the app and create incentives. Admin will log in to the app in the usual way and will be redirected to the landing/home page. Admins will be able to see a link to navigate to the admin page from the home page. 
+Before the apps can be used by end users, Admins will have to log in to the app and create activities and rewards. They will log in to the app and navigate to the Admin module through a link at the top of the landing page.
 The admin page will have the following tabs:
 1. Approve rewards
  - Adjust points
