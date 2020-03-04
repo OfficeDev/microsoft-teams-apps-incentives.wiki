@@ -1,17 +1,17 @@
 ## Incentives App Template
 
-Incentives is a Teams Power App template designed to incentivize and track participation in training and other roll out activities like Town Hall Attendance.
+Incentives is a Teams Power App template designed to incentivize and track participation in training and other adoption and change management initiatives.
 The app is based on a system of rewarding success and effort in the workplace by allowing employees to earn prizes or recognition once they complete nominated activities.
 
-Details:
+Core Scenario:
 - Employees participate in incentivized events or activities and then enter a unique code in the App, thus receiving points for each activity. The unique code is set when an activity is created by Admins and passed onto the participants on completion of the activity.
 - Employees can track their progress on the Leaderboard
 - Points can be redeemed for Rewards (Coffee, Food, Shopping, etc…)
 - The organization can then leverage the data to track and report on progress associated with employee participation
 
-The usual app workflow would be
-- App Admins will create activities and assign points for each activity. They will also create rewards and set the min no of points that users will have to accumulate to be eligible for those rewards.
-- End users on completion of an activity will be awarded the set no of points for the activity. They will start accumulating points for each activity they complete.
+The usual app workflow would be:
+- App Admins will create activities and assign points for each activity. They will also create rewards and set the min number of points that users will have to accumulate to be eligible for those rewards.
+- End users on completion of an activity will be awarded the set number of points for the activity. They will start accumulating points for each activity they complete.
 - They will be able to request rewards once they become eligible for them and choose to claim one or more of them
 - For every reward requested by end users, Admins will approve the request by providing a unique voucher code for the reward which can be then redeemed by end users at retail outlets/cafeteria etc.
 
