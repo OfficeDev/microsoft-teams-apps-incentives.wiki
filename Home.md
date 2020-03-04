@@ -10,10 +10,10 @@ Core Scenario:
 - The organization can then leverage the data to track and report on progress associated with employee participation
 
 The usual app workflow would be:
-- App Admins will create activities and assign points for each activity. They will also create rewards and set the min number of points that users will have to accumulate to be eligible for those rewards.
+- App Admins will create activities and assign points for each activity. They will also create rewards and set the minimum number of points that users will have to accumulate to be eligible for those rewards.
 - End users on completion of an activity will be awarded the set number of points for the activity. They will start accumulating points for each activity they complete.
 - They will be able to request rewards once they become eligible for them and choose to claim one or more of them
-- For every reward requested by end users, Admins will approve the request by providing a unique voucher code for the reward which can be then redeemed by end users at retail outlets/cafeteria etc.
+- For every reward requested by an end user, Admins will approve the request individually by providing a unique voucher code for the reward which can be then redeemed by the end users at retail outlets/cafeteria etc.
 
 The app is divided into two modules:
 
@@ -36,9 +36,9 @@ The admin page will have the following tabs:
 1. **Update activities**: Add and edit activities 
 2. **Update rewards**: Add and edit rewards
 3. **Approve rewards**: Approve reward requests from users and assign voucher codes
-4. **Adjust points**: Manually add or remove points for a user. For Ex: Admins can adjust points for a user if they finds out if the user has not completed a activity but has marked it as complete in the App.   
+4. **Adjust points**: Manually add or remove points for a user. For Ex: Admins can adjust points for a user if they find out that the user has not completed an activity but has marked it as complete in the App.   
 
-Admins can navigate back to the home page at any point. They will be able to perform all the activities that an end user can perform.
+Admins can navigate back to the home page at any point. They will be able to perform all the activities that an end user can perform. Please note that the voucher codes are created outside the scope of the app. It is assumed that the Admins keep a list of such codes to track the usage of the total budget/reward pool. The app will accept any codes the admin chooses to enter.
 
 <<ToDo>> Placeholder for mockup of Admin module
 
