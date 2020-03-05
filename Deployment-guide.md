@@ -144,10 +144,7 @@ Please ignore this step from 1-7 if you already have a team of admins(who have p
 
 	[[/Images/ImportPackage2.png| Import package step 2]]
 	
-        [[/Images/ImportPackage3.png|Import package step 3]]
-
-
-#Step 4: Edit Data source
+# Step 4: Edit Data source
 
 1. Click on **Open app** link when zip package is successfully imported. You will be redirected to Power Apps portal.
   
