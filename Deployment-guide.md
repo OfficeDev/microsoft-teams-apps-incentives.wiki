@@ -1,33 +1,17 @@
-
-## Deployment Guide
-
-
 **Prerequisites**
 
 To begin, you will need:
   
 - Power Apps Studio
 - SharePoint
-- Office 365
+- [Office 365 Groups connector](https://docs.microsoft.com/en-us/connectors/office365groups/)
 - A copy of the Incentives app zip [package](https://github.com/OfficeDev/<TODO>/blob/master/Package/IncentivesApp/IncentivesApp.zip)
 
-# Step 1: Create new Team for Incentive Power Apps tab
+# Step 1: Create SharePoint site and SharePoint lists
 
-Please ignore this step if you already have a Team. You can continue with *Step 2* to create SharePoint lists.  
+Please follow below steps to create a new SharePoint site and lists:
 
-1. Open Teams desktop app or open [https://teams.microsoft.com/go#](https://teams.microsoft.com/go#) 
-2. Click on the **Teams** tab in the left menu bar
-3. Click on **Join or create team** > click **Create team** button
-4. Select **Build your team from scratch** > Select **Private** 
-5. Provide Team name and description > Click **Next** 
-6. After that a popup will open where you need to add members in your created team. Add all the members and then close the popup.
-7. The team will get created successfully which will also create a SharePoint site of the same name.
-
-# Step 2: Create SharePoint lists
-
-Incentive apps leverages SharePoint list as a data store. Please follow below steps to create SharePoint list:
-
-It is recommend to execute the PowerShell script to create SharePoint site and list. However you can skip this step and can also manually create the SharePoint list from section `Create SharePoint lists manually`.
+If you have Global or SharePoint admin permission, then please use below PowerShell script to create SharePoint site and list. However if you do not have permission then please skip PowerShell exceution and refer manual SharePoint site creation under `Create SharePoint lists manually`.
 
 * Download and open the PowerShell [Create-Incentive-SharePointList.ps1](https://github.com/OfficeDev/microsoft-teams-apps-incentives/master/blob/Deployment/Create-Incentive-SharePointList.ps1) script in PowerShell Administrator mode by providing its path.
 * Script requires 2 parameters i.e. 
@@ -41,7 +25,7 @@ It is recommend to execute the PowerShell script to create SharePoint site and l
 
    _Note: you will have to provide user credentials for authentication_
 
-* Please navigate to SharePoint site to confirm SharePoints are created. (add screenshot)
+* Click on Site Content on left menu bar and confirm if there are 4 SharePoints lists created successfully. 
 
     Note: 
 	* Please make sure to click on each SharePoint list to see all columns are created, as the same will be linked with Power Apps
@@ -122,51 +106,31 @@ Note: *While creating each list, no need to add "Title" column, because sharepoi
 
  *The attachments are present by default in every list and you can unhide them by right clicking it* 
 
-# Step 3: Create Incentive admins group 
+# Step 2: Create Incentive admins group 
 
-We highly recommend to create group using below PowerShell script for admins. However you can skip this step to manually create group from Azure subscription.
+Please ignore this step from 1-7 if you already have a team of admins(who have privilege to manage and share incentive & rewards) and continue with #8. 
 
-1. Open the file GroupIdPowerShellScript.ps1 file in PowerShell Administrator mode by providing its path (Admin can download the PowerShell file inside 'Script' of the repository).
-2. Admin has to provide 'groupname' parameters before running the PowerShell file 
-3 Execute the following script
+1. Open Teams desktop app or open [https://teams.microsoft.com/go#](https://teams.microsoft.com/go#) 
+2. Click on the **Teams** tab in the left menu bar
+3. Click on **Join or create team** > click **Create team** button
+4. Select **Build your team from scratch** > Select **Private** 
+5. Provide Team name and description > Click **Next** 
+6. After that a popup will open where you need to add members in your created team. Add all the members and then close the popup.
+7. Confirm if new team is created successfully. 
+8. Next to team name, click on the "..." and select "Get link to team".
 
-   > .\GroupIdPowerShellScript.ps1 -groupName "incentive_admins"
+   ![ID1](/Wiki/Images/ID1.png)
 
-4. You can get the groupID after running the script i.e. groupname_groupID
-5. Copy the groupID as it will be needed in further steps
+9. Click on "Copy" to copy the link to clipboard and get the groupId query string value as shown below:
 
+   ![ID2](/Wiki/Images/ID2.png)
+ 
+10. Copy the groupId as it will be used in further steps (Step 4 > #8)
 
-Please follow below steps if you have Azure subscription 
-
-1. Navigate to https://aad.portal.azure.com/#blade/Microsoft_AAD_IAM/GroupsManagementMenuBlade/AllGroups
-2. Click on + New group > fill the details > Create 
-
-   ![addgroup](/Wiki/Images/AddGroup.png)
-
-3. After successfully creating the group,click on that particular group where you can get the Group ID. 
-
-   ![groupID](/Wiki/Images/GetGroupID.png)
-
-4. For adding members in that group, click on members > + Add members
-
-   ![Adding_members](/Wiki/Images/Adding_members.png)
-
-   ![Adding_members2](/Wiki/Images/Adding_members2.png)
-
-5. Add yourself also as a member of that group.   
-
-6. Copy the groupID as it will be needed in further steps
+   ![ID3](/Wiki/Images/ID3.png)
 
 
-# Step 4: Giving Permission to SharePoint List
-
-1. Go to SharePoint site > click Settings icon in the side header > click **Site permissions** > **Advanced Permissions settings** 
-2. Click on 'Grant Permission' on top left corner.
-3. Add the group name meant for admin users in the popup and and click on Share.
-
-	![permission](/Wiki/Images/permission.png)
-
-# Step 5: Import Package in Power Apps using zip file
+# Step 3: Import Package in Power Apps using zip file
 
 1. Navigate to Power Apps. [Click here](https://make.powerapps.com)
 2. Click on Apps in the left side pane and click on Import canvas app.
@@ -182,7 +146,7 @@ Please follow below steps if you have Azure subscription
 	![ImportPackage3](/Wiki/Images/ImportPackage3.png)
 
 
-#Step 6: Edit Data source
+#Step 4: Edit Data source
 
 1. Click on **Open app** link when zip package is successfully imported. You will be redirected to Power Apps portal.
   
@@ -208,7 +172,7 @@ Please follow below steps if you have Azure subscription
 
   ![AdminGroup9](/Wiki/Images/AdminGroup9.png)
 
-# Step 7: Share Power Apps
+# Step 5: Share Power Apps
 
 1. Admin needs to share the app to all individuals who will be using the app.
 
@@ -223,7 +187,7 @@ Please follow below steps if you have Azure subscription
 5. Enter the group name meant for users in the popup and click on Share. You can also add additional members if needed. This is required to allow members to access Incentives app. 
 
 
-# Step 8: Export Teams Package
+# Step 6: Export Teams Package
 
 1. Open [https://make.preview.powerapps.com/](https://make.preview.powerapps.com/)
 
@@ -235,7 +199,7 @@ Please follow below steps if you have Azure subscription
 
 4. Click on Download App in the popup to download a zip package.
 
-# Step 9: Adding app to teams
+# Step 7: Adding app to teams
 
 1. Go to Teams > Apps (in the left menu) > Upload a Custom App.
 2. Select the downloaded zip package from the previous step.
