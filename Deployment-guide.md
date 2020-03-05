@@ -11,7 +11,7 @@ To begin, you will need:
 
 Please follow below steps to create a new SharePoint site and lists:
 
-If you have Global or SharePoint admin permission, then please use below PowerShell script to create SharePoint site and list. However if you do not have permission then please skip PowerShell exceution and refer manual SharePoint site creation under [Create SharePoint lists manually](https://github.com/OfficeDev/microsoft-teams-apps-incentives/wiki/Deployment-guide#create-sharepoint-lists-manually).
+We recommend to use below PowerShell script to create SharePoint site and list. However if you do not have permission(or not able to do so due to other security parameters in tenant) then please skip PowerShell exceution and refer manual SharePoint site creation under [Create SharePoint lists manually](https://github.com/OfficeDev/microsoft-teams-apps-incentives/wiki/Deployment-guide#create-sharepoint-lists-manually).
 
 * Download and open the PowerShell [Create-Incentive-SharePointList.ps1](https://github.com/OfficeDev/microsoft-teams-apps-incentives/master/blob/Deployment/Create-Incentive-SharePointList.ps1) script in PowerShell Administrator mode by providing its path.
 * Script requires 2 parameters i.e. 
@@ -163,7 +163,7 @@ Please ignore this step from 1-7 if you already have a team of admins(who have p
 
 	[[/Images/chooseList.png|Select SharePoint list]]
 
-8. On left menu > select Tree view > app > under formula bar at the top > 'OnStart' function. Please paste the admin teams's group id created in Step 3.
+8. On left menu > select Tree view > app > under formula bar at the top > 'OnStart' function. Replace the `Enter your GroupId here` with the Admin team group id created in Step 3.
 
       [[/Images/AdminGroup9.png|Admin group id]]
 
