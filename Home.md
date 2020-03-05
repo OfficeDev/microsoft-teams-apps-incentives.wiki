@@ -26,7 +26,7 @@ This is the app landing page that is displayed to the users once they login to t
 4. **Your progress**: Shows metrics related to user's current progress like Accumulated points, No of rewards collected etc.  
 5. **Activities with incentives**: Shows the list of activities which are currently running and active.
 
-<<ToDo>> Placeholder for mockup of Home screen
+<<ToDo>> Placeholder for mock up of Home screen
 
 **Admin**
 
