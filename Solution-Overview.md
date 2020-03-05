@@ -1,5 +1,3 @@
-# Solution overview
-
 Incentives app is created using Power Apps platform which leverages services such as Power Apps and connectors such as SharePoint List, Office 365 Users, Office 365 Groups.
 
 **Power App**
@@ -22,7 +20,6 @@ Similarly when the admin logs in the app, it will land on the home page, along w
 - Can create, update and delete activities and rewards
 - Can add/remove rewards of individual users
 - Can create new voucher codes for activities and rewards
-
 
 **Connectors**
 
