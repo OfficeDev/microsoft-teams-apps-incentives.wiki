@@ -42,7 +42,7 @@ Please follow below steps only if you are creating SharePoint list manually.
 
 1. Click on the new option on the left side of page and select List.
 
-  ![createnewlist](/Wiki/Images/createnewlist.png)
+  [[/Images/createnewlist.png|Create new SharePoint list]]
  
 2. Add list name as **Incentives** (make sure to follow the names of list and columns as provided) and click on create. 
   
@@ -70,8 +70,8 @@ Note: *While creating each list, no need to add "Title" column, because sharepoi
 |Name of Column|Type|Comment|
 |---|---|---|
 |Title|Single line of text|Auto generated unique id by SharePoint|
-|Name|Single line of text|Reward name (upto 30 characters)|
-|Points|Number|Reward points (upto 4 characters)|
+|Name|Single line of text|Reward name (up to 30 characters)|
+|Points|Number|Reward points (up to 4 characters)|
 |CreatedBy|Single line of text|User object identifier GUID provided by Office 365 connector|
 |CreatedOn|Date|Reward created date time stamp|
 |UpdatedBy|Single line of text|User object identifier GUID provided by Office 365 connector|
@@ -85,8 +85,8 @@ Note: *While creating each list, no need to add "Title" column, because sharepoi
 |Title|Single line of text|User object identifier GUID provided by Office 365 connector|
 |UserName|Single line of text|User name|
 |IncentiveName|Single line of text|Incentive name (upto 30 characters)|
-|IncentivePoints|Number|Incentive points (upto 4 characters)|
-|IncentiveCode|Single line of text|Alpha numberic value provided by admin. For e.g. INC1231 (upto 10 characters)|
+|IncentivePoints|Number|Incentive points (up to 4 characters)|
+|IncentiveCode|Single line of text|Alpha numeric value provided by admin. For e.g. INC1231 (up to 10 characters)|
 |ReceivedOn|Date|Date time stamp|
 |ReasonForEdit|Single line of text|Reason for which points are being added or removed|
 
@@ -97,10 +97,10 @@ Note: *While creating each list, no need to add "Title" column, because sharepoi
 |---|---|---|
 |Title|Single line of text|User object identifier GUID provided by Office 365 connector|
 |UserName|Single line of text|User name|
-|RewardName|Single line of text|Reward name (upto 30 characters)|
-|RewardPoint|Number|Reward points (upto 4 characters)|
+|RewardName|Single line of text|Reward name (up to 30 characters)|
+|RewardPoint|Number|Reward points (up to 4 characters)|
 |Status|Single line of text|Whether the reward has been 'claimed' by user or 'claimed' by user|
-|VoucherCode|Single line of text|Unique voucher code provided by admins (upto 10 characters)|
+|VoucherCode|Single line of text|Unique voucher code provided by admins (up to 10 characters)|
 |CreatedOn|Date|Date time stamp|
 
 
@@ -119,15 +119,15 @@ Please ignore this step from 1-7 if you already have a team of admins(who have p
 7. Confirm if new team is created successfully. 
 8. Next to team name, click on the "..." and select "Get link to team".
 
-   ![ID1](/Wiki/Images/ID1.png)
+   [[/Images/ID1.png|Get link]]
 
 9. Click on "Copy" to copy the link to clipboard and get the groupId query string value as shown below:
 
-   ![ID2](/Wiki/Images/ID2.png)
+   [[/Images/ID2.png|Get group id]]
  
 10. Copy the groupId as it will be used in further steps (Step 4 > #8)
 
-   ![ID3](/Wiki/Images/ID3.png)
+   [[/Images/ID3.png|Copy group id]]
 
 
 # Step 3: Import Package in Power Apps using zip file
@@ -137,13 +137,14 @@ Please ignore this step from 1-7 if you already have a team of admins(who have p
 3. Import the [package](https://github.com/OfficeDev/<todo>) zip file.
 4. Click on the wrench icon present under ‘Action’ label to changes the name of the app. Change the name of the app and click on save.
 
-	![ImportPackage1](/Wiki/Images/ImportPackage1.png)
+	[[/Images/ImportPackage1.png|Import package step 1]]
 
 5. Click on import button at bottom. 
 6. You will see a successful image as below:
 
-	![ImportPackage2](/Wiki/Images/ImportPackage2.png)
-	![ImportPackage3](/Wiki/Images/ImportPackage3.png)
+	[[/Images/ImportPackage2.png| Import package step 2]]
+	
+        [/Images/ImportPackage3.png|Import package step 3]]
 
 
 #Step 4: Edit Data source
@@ -153,24 +154,24 @@ Please ignore this step from 1-7 if you already have a team of admins(who have p
 2. Click on **Open** menu at the left side > **Power Apps** > Incentives App which you have imported.
 3. The app will request your permission to use all the listed data connections.
 
-	![AllowConsentPopUp](/Wiki/Images/13_AllowConsentPopUp.png)
+	[[/Images/13_AllowConsentPopUp.png|AllowConsentPopUp]]
   
 4. Once the app opens, in the horizontal menu, click on **View** and select **Data sources**.
 5. Search for SharePoint and select it.
 
-	 ![selectsharepoint](/Wiki/Images/6_selectsharepoint.png)
+	 [[/Images/6_selectsharepoint.png|Select SharePoint]]
  
 6. Enter the newly created SharePoint URL in pop-up window.
 
-	![SharePointDatasource_1](/Wiki/Images/SharepointDatasource_1.png)
+	[[/Images/SharepointDatasource_1.png|Select data source]]
 
 7. Choose Incentives, Rewards, UserIncentives, UserRewards lists and select connect.
 
-	![chooseList](/Wiki/Images/chooseList.png)
+	[[/Images/chooseList.png|Select SharePoint list]]
 
 8. On app 'OnStart' function, paste the groupId of the admin group which you have created before.
 
-  ![AdminGroup9](/Wiki/Images/AdminGroup9.png)
+       [[/Images/AdminGroup9.png|Admin group id]]
 
 # Step 5: Share Power Apps
 
@@ -180,7 +181,7 @@ Please ignore this step from 1-7 if you already have a team of admins(who have p
 
 3. Go to Apps menu in the left menu bar and you will be able to see the app you have imported.
 
-	![SharingApp1](/Wiki/Images/SharingApp1.png)
+	[[/Images/SharingApp1.png|Share App]]
 
 4. Click on 3 dots (Options) for your app and click on Share.
 
@@ -195,7 +196,7 @@ Please ignore this step from 1-7 if you already have a team of admins(who have p
 
 3. Click on 3 dots (Options) for your app and click on Add to Teams.
 
-	![SharingApp1](/Wiki/Images/SharingApp1.png)
+	[[/Images/SharingApp1.png|Share apps]]
 
 4. Click on Download App in the popup to download a zip package.
 
@@ -207,9 +208,9 @@ Please ignore this step from 1-7 if you already have a team of admins(who have p
 4. Select the team created in Step 1.
 5. Click on **Setup a tab**.
 
-	![AddToTeams1](/Wiki/Images/AddToTeams1.png)
+	[[/Images/AddToTeams1.png|Add to Teams]]
  
 6. The description for the app will be shown in the popup, click on Save. 
 7. You will be able to see the app in the tab.
 
-![AddToTeams2](/Wiki/Images/AddToTeams2.png)
+   [[/Images/AddToTeams2.png|Add as tab]]
