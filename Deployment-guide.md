@@ -25,7 +25,7 @@ If you have Global or SharePoint admin permission, then please use below PowerSh
 
    _Note: you will have to provide user credentials for authentication_
 
-* Click on Site Content on left menu bar and confirm if there are 4 SharePoints lists created successfully. 
+* Click on Site Content on left menu bar and confirm if there are 4 SharePoint lists created successfully. 
 
     Note: 
 	* Please make sure to click on each SharePoint list to see all columns are created, as the same will be linked with Power Apps
@@ -48,7 +48,7 @@ Please follow below steps only if you are creating SharePoint list manually.
   
 3. Add below columns under **Incentives** list:
 
-Note: *While creating each list, no need to add "Title" column, because sharepoint will automatically create that column*
+Note: *While creating each list, no need to add "Title" column, because SharePoint will automatically create that column*
 
 |Name of Column|Type|Comment|
 |---|---|---|
@@ -99,7 +99,7 @@ Note: *While creating each list, no need to add "Title" column, because sharepoi
 |UserName|Single line of text|User name|
 |RewardName|Single line of text|Reward name (up to 30 characters)|
 |RewardPoint|Number|Reward points (up to 4 characters)|
-|Status|Single line of text|Whether the reward has been 'claimed' by user or 'claimed' by user|
+|Status|Single line of text|Set status as 'Claimed' or 'Approved'|
 |VoucherCode|Single line of text|Unique voucher code provided by admins (up to 10 characters)|
 |CreatedOn|Date|Date time stamp|
 
@@ -134,7 +134,7 @@ Please ignore this step from 1-7 if you already have a team of admins(who have p
 
 1. Navigate to Power Apps. [Click here](https://make.powerapps.com)
 2. Click on Apps in the left side pane and click on Import canvas app.
-3. Import the [package](https://github.com/OfficeDev/<todo>) zip file.
+3. Import the [package](https://github.com/OfficeDev/microsoft-teams-apps-incentives/blob/master/Deployment/IncentivesApp.zip) zip file.
 4. Click on the wrench icon present under ‘Action’ label to changes the name of the app. Change the name of the app and click on save.
 
 	[[/Images/ImportPackage1.png|Import package step 1]]
