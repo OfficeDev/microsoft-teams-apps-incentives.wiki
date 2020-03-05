@@ -11,7 +11,7 @@ To begin, you will need:
 
 Please follow below steps to create a new SharePoint site and lists:
 
-If you have Global or SharePoint admin permission, then please use below PowerShell script to create SharePoint site and list. However if you do not have permission then please skip PowerShell exceution and refer manual SharePoint site creation under `Create SharePoint lists manually`.
+If you have Global or SharePoint admin permission, then please use below PowerShell script to create SharePoint site and list. However if you do not have permission then please skip PowerShell exceution and refer manual SharePoint site creation under [Create SharePoint lists manually](https://github.com/OfficeDev/microsoft-teams-apps-incentives/wiki/Deployment-guide#create-sharepoint-lists-manually).
 
 * Download and open the PowerShell [Create-Incentive-SharePointList.ps1](https://github.com/OfficeDev/microsoft-teams-apps-incentives/master/blob/Deployment/Create-Incentive-SharePointList.ps1) script in PowerShell Administrator mode by providing its path.
 * Script requires 2 parameters i.e. 
