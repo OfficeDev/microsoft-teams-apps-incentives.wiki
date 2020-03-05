@@ -1,45 +1,46 @@
-## Incentives app
+## Incentives App Template
 
-Incentives app is designed to encourage users to work towards achieving a set target or goal.
+Incentives is a Teams Power App template designed to incentivize and track participation in training and other adoption and change management initiatives.
+The app is based on a system of rewarding success and effort in the workplace by allowing employees to earn prizes or recognition once they complete nominated activities.
 
-The app describes a system of rewarding success and effort in the workplace by allowing employees to earn prizes or recognition once the users complete the set incentive.
-It is built by leveraging the capabilities offered by Power Apps enabling users to complete activities, earn points and redeem rewards against the collected points. It increases participation from users through gamifying methods.
+Core Scenario:
+- Employees participate in incentivized events or activities and then enter a unique code in the App, thus receiving points for each activity. The unique code is set when an activity is created by Admins and passed onto the participants on completion of the activity.
+- Employees can track their progress on the Leaderboard
+- Points can be redeemed for Rewards (Coffee, Food, Shopping, etc…)
+- The organization can then leverage the data to track and report on progress associated with employee participation
 
-Incentives app has two screens :
+The usual app workflow would be:
+- App Admins will create activities and assign points for each activity. They will also create rewards and set the minimum number of points that users will have to accumulate to be eligible for those rewards.
+- End users on completion of an activity will be awarded the set number of points for the activity. They will start accumulating points for each activity they complete.
+- They will be able to request rewards once they become eligible for them and choose to claim one or more of them
+- For every reward requested by an end user, Admins will approve the request individually by providing a unique voucher code for the reward which can be then redeemed by the end users at retail outlets/cafeteria etc.
+
+The app is divided into two modules:
 
 **Home**
 
-When user clicks on the tab where 'Incentives' app is installed (in a group chat, channel or in any personal chat), the app will prompt the user to provide relevant permissions. User will have to click on allow which will then redirect the user to the home page of the application.
-The home/landing page is divided into five sections which forms typical dashboard view:
- - Collect your points
- - Leaderboard
- - Rewards 
- - Your progress
- - Activities with incentives
+This is the app landing page that is displayed to the users once they login to the app. The page is divided into 5 sections
+1. **Collect your points**: Users will be able to collect points by entering unique codes for each activity.
+2. **Leaderboard**: Shows the user's current ranking compared to peers within the organization. 
+3. **Rewards**: Shows a catalog of rewards which are available.
+4. **Your progress**: Shows metrics related to user's current progress like Accumulated points, No of rewards collected etc.  
+5. **Activities with incentives**: Shows the list of activities which are currently running and active.
 
-![UserPage](/Wiki/Images/HomePage.png)
+<<ToDo>> Placeholder for mock up of Home screen
+
 **Admin**
 
-Before the apps can be used by users, admin will have to log in to the app and create incentives. Admin will log in to the app in the usual way and will be redirected to the landing/home page. Admins will be able to see a link to navigate to the admin page from the home page. 
+Before the apps can be used by end users, Admins will have to log in to the app and create activities and rewards. They will log in to the app and navigate to the Admin module through a link at the top of the landing page.
+
 The admin page will have the following tabs:
- - Approve rewards
- - Adjust points
- - Update activities
- - Update rewards
+1. **Update activities**: Add and edit activities 
+2. **Update rewards**: Add and edit rewards
+3. **Approve rewards**: Approve reward requests from users and assign voucher codes
+4. **Adjust points**: Manually add or remove points for a user. For Ex: Admins can adjust points for a user if they find out that the user has not completed an activity but has marked it as complete in the App.   
 
-Admin users can navigate back to the home page at any point of time. They will be able to perform all the activities that an end user can perform.
+Admins can navigate back to the home page at any point. They will be able to perform all the activities that an end user can perform. Please note that the voucher codes are created outside the scope of the app. It is assumed that the Admins keep a list of such codes to track the usage of the total budget/reward pool. The app will accept any codes the admin chooses to enter.
 
-
-![AdminPage](/Wiki/Images/AdminPage1.png)
-
-![AdminPage](/Wiki/Images/AdminPage2.png)
-
-![AdminPage](/Wiki/Images/AdminPage3.png)
-
-![AdminPage](/Wiki/Images/AdminPage4.png)
-
-
-
+<<ToDo>> Placeholder for mockup of Admin module
 
 - [Solution overview](Solution-Overview)
 
