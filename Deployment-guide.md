@@ -144,7 +144,7 @@ Please ignore this step from 1-7 if you already have a team of admins(who have p
 
 	[[/Images/ImportPackage2.png| Import package step 2]]
 	
-        [/Images/ImportPackage3.png|Import package step 3]]
+        [[/Images/ImportPackage3.png|Import package step 3]]
 
 
 #Step 4: Edit Data source
@@ -152,26 +152,23 @@ Please ignore this step from 1-7 if you already have a team of admins(who have p
 1. Click on **Open app** link when zip package is successfully imported. You will be redirected to Power Apps portal.
   
 2. Click on **Open** menu at the left side > **Power Apps** > Incentives App which you have imported.
-3. The app will request your permission to use all the listed data connections.
-
-	[[/Images/13_AllowConsentPopUp.png|AllowConsentPopUp]]
-  
-4. Once the app opens, in the horizontal menu, click on **View** and select **Data sources**.
-5. Search for SharePoint and select it.
+3. The app will request your permission to use all the listed data connections. 
+4. Go to left menu > click **View** and select **Data sources**.
+5. Search and select SharePoint 
 
 	 [[/Images/6_selectsharepoint.png|Select SharePoint]]
  
-6. Enter the newly created SharePoint URL in pop-up window.
+6. Enter the created SharePoint URL created in Step 1 in pop-up window.
 
 	[[/Images/SharepointDatasource_1.png|Select data source]]
 
-7. Choose Incentives, Rewards, UserIncentives, UserRewards lists and select connect.
+7. Select Incentives, Rewards, UserIncentives, UserRewards lists check boxes and click connect.
 
 	[[/Images/chooseList.png|Select SharePoint list]]
 
-8. On app 'OnStart' function, paste the groupId of the admin group which you have created before.
+8. On left menu > select Tree view > app > under formula bar at the top > 'OnStart' function. Please paste the admin teams's group id created in Step 3.
 
-       [[/Images/AdminGroup9.png|Admin group id]]
+      [[/Images/AdminGroup9.png|Admin group id]]
 
 # Step 5: Share Power Apps
 
