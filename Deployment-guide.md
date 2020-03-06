@@ -7,7 +7,7 @@ To begin, you will need:
 - [Office 365 Groups connector](https://docs.microsoft.com/en-us/connectors/office365groups/)
 - A copy of the Incentives app zip [package](https://github.com/OfficeDev/<TODO>/blob/master/Package/IncentivesApp/IncentivesApp.zip)
 
-# Step 1: Create SharePoint site and SharePoint lists
+# Step 1: Create SharePoint lists
 
 Please follow below steps to create a new SharePoint site and lists:
 
