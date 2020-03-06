@@ -1,5 +1,3 @@
-## Troubleshooting
-
 # General template issues
 
 **Generic possible issues**
@@ -8,7 +6,7 @@ There are certain issues that are common to Power Apps app templates.
 
 **Problems deploying to a tenant**
 
-**1. Cannot find the data source “Datasourcename”.**
+**1. Cannot find the data source “Data source name”.**
 
 **Reasons**: This error usually occurs when SharePoint site/list does not exist or it belongs to a different tenant.
 
@@ -26,15 +24,15 @@ While creating column in SharePoint list, an error occurs showing that 'A column
 
 **Problems related to PowerShell script**
 
-**1. Cannot run powershell script**
+**1. Cannot run PowerShell script**
 
-While running powershell script, sometimes user gets 'SharePointpnp error'.
+While running PowerShell script, sometimes user gets 'SharePoint pnp error'.
 
 **Fix**: If this type of error occurs then run this: "Install-Module SharePointPnPPowerShellOnline"
 
 **2. File  is not digitally signed**
 
-While running powershell script, sometimes user gets an error showing 'File  is not digitally signed'.
+While running PowerShell script, sometimes user gets an error showing 'File  is not digitally signed'.
 
 **Fix**: If this type of error occurs then run this: "Set-ExecutionPolicy -ExecutionPolicy unrestricted"
  
