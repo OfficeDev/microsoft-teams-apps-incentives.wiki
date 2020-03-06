@@ -26,7 +26,7 @@ This is the app landing page that is displayed to the users once they login to t
 4. **Your progress**: Shows metrics related to user's current progress like Accumulated points, No of rewards collected etc.  
 5. **Activities with incentives**: Shows the list of activities which are currently running and active.
 
-<<ToDo>> Placeholder for mock up of Home screen
+[[/Images/Incentives_Home.png|Home screen]]
 
 **Admin**
 
@@ -40,7 +40,7 @@ The admin page will have the following tabs:
 
 Admins can navigate back to the home page at any point. They will be able to perform all the activities that an end user can perform. Please note that the voucher codes are created outside the scope of the app. It is assumed that the Admins keep a list of such codes to track the usage of the total budget/reward pool. The app will accept any codes the admin chooses to enter.
 
-<<ToDo>> Placeholder for mockup of Admin module
+[[/Images/Incentives_Admin.png|Admin screen]]
 
 - [Solution overview](Solution-Overview)
 
