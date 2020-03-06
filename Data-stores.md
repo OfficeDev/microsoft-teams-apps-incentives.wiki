@@ -1,7 +1,6 @@
-## Data Stores
+
 
 Incentives app uses Office 365 connectors to get user information and uses SharePoint lists for data storage.
-
 
 
 ### SharePoint List
