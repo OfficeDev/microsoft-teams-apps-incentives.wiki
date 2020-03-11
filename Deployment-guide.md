@@ -5,7 +5,7 @@ To begin, you will need:
 - Power Apps Studio
 - SharePoint
 - [Office 365 Groups connector](https://docs.microsoft.com/en-us/connectors/office365groups/)
-- A copy of the Incentives app zip [package](https://github.com/OfficeDev/<TODO>/blob/master/Package/IncentivesApp/IncentivesApp.zip)
+- A copy of the Incentives app zip [package](https://github.com/OfficeDev/microsoft-teams-apps-incentives/blob/master/Deployment/IncentivesApp.zip?raw=true)
 
 # Step 1: Create SharePoint lists
 
@@ -13,7 +13,7 @@ Please follow below steps to create a new SharePoint site and lists:
 
 We recommend to use below PowerShell script to create SharePoint site and list. However if you do not have permission(or not able to do so due to other security parameters in tenant) then please skip PowerShell exceution and refer manual SharePoint site creation under [Create SharePoint lists manually](https://github.com/OfficeDev/microsoft-teams-apps-incentives/wiki/Deployment-guide#create-sharepoint-lists-manually).
 
-* Download and open the PowerShell [Create-Incentive-SharePointList.ps1](https://github.com/OfficeDev/microsoft-teams-apps-incentives/master/blob/Deployment/Create-Incentive-SharePointList.ps1) script in PowerShell Administrator mode by providing its path.
+* Download and open the PowerShell [Create-Incentive-SharePointList.ps1](https://github.com/OfficeDev/microsoft-teams-apps-incentives/blob/master/Deployment/Create-Incentive-SharePointList.ps1) script in PowerShell Administrator mode by providing its path.
 * Script requires 2 parameters i.e. 
    * baseurl: the SharePoint host URL (for e.g. https://m365x699623.sharepoint.com) parameters before running the PowerShell file as below: baseurl
    * sitename: SharePoint site where list will be created. For e.g. Incentives
@@ -55,7 +55,7 @@ Note: *While creating each list, no need to add "Title" column, because SharePoi
 |Title|Single line of text|Auto generated unique id by SharePoint|
 |Name|Single line of text|Incentive name (upto 30 characters)|
 |Points|Number|Incentive points (upto 4 characters)|
-|IncentiveCode|Single line of text|Alpha numberic value provided by admin. For e.g. INC1231(upto 10 characters)|
+|IncentiveCode|Single line of text|Alpha numeric value provided by admin. For e.g. INC1231(upto 10 characters)|
 |CreatedBy|Single line of text|User object identifier GUID provided by Office 365 connector|
 |CreatedOn|Date|Incentive created date time stamp|
 |DueDate|Date|Incentive expiration date time stamp provided by admin|
@@ -134,7 +134,7 @@ Please ignore this step from 1-7 if you already have a team of admins(who have p
 
 1. Navigate to Power Apps. [Click here](https://make.powerapps.com)
 2. Click on Apps in the left side pane and click on Import canvas app.
-3. Import the [package](https://github.com/OfficeDev/microsoft-teams-apps-incentives/blob/master/Deployment/IncentivesApp.zip) zip file.
+3. Import the [package](https://github.com/OfficeDev/microsoft-teams-apps-incentives/blob/master/Deployment/IncentivesApp.zip?raw=true) zip file.
 4. Click on the wrench icon present under ‘Action’ label to changes the name of the app. Change the name of the app and click on save.
 
 	[[/Images/ImportPackage1.png|Import package step 1]]
