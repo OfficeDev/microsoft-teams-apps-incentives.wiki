@@ -29,7 +29,7 @@ We recommend to use below PowerShell script to create SharePoint site and list. 
 
     Note: 
 	* Please make sure to click on each SharePoint list to see all columns are created, as the same will be linked with Power Apps
-	* Images once uploaded are shown under 'Attachments' which is hidden by default. Click on Add column > Show/hide columns >  
+	* Images once uploaded are shown under 'Attachments' which is hidden by default. Click on Add column > Show/hide columns 
 
 * Please copy the name of the site as it will be used in further steps.
 
